@@ -1,0 +1,20 @@
+{
+  "upstream_repository": "https://github.com/jumpserver/koko.git",
+  "default_tag": "v4.10.22",
+  "patch_revision": 1,
+  "validated_baseline": {
+    "tag": "v4.10.22",
+    "sha": "82def993685b1acc4fb622baf2a1661929c4802e"
+  },
+  "patches": [
+    "patches/generic-tcp-forward.patch"
+  ],
+  "dependency_fixes": [
+    {
+      "id": "upstream-pr-2085",
+      "reference": "https://github.com/jumpserver/koko/pull/2085",
+      "module": "golang.org/x/crypto",
+      "minimum": "v0.56.0"
+    }
+  ]
+}
